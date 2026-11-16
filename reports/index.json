@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.10"
+    "version": "3.25.0"
   },
   "entries": [
+    {
+      "id": "20261115-200609-yazx",
+      "title": "Lightspeed Jack",
+      "commanders": [
+        "Lightspeed Jack"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-11-16T01:06:09.000Z",
+      "dateEnd": "2026-11-16T02:06:44.183Z",
+      "dateLabel": "11/15/2026, 8:06:09 PM - 11/15/2026, 9:06:44 PM",
+      "url": "https://woahs-pub.github.io/gw2-axibridge-reports/?report=20261115-200609-yazx",
+      "publishedBy": "woahs-pub",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 15,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 42,
+        "avgEnemySize": 45
+      }
+    },
     {
       "id": "20261111-203227-exxu",
       "title": "Tilted Illusion",
