@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261122-195321-6can",
+      "title": "Lightspeed Jack",
+      "commanders": [
+        "Lightspeed Jack"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-11-23T00:53:21.000Z",
+      "dateEnd": "2026-11-23T01:57:25.830Z",
+      "dateLabel": "11/22/2026, 7:53:21 PM - 11/22/2026, 8:57:25 PM",
+      "url": "https://woahs-pub.github.io/gw2-axibridge-reports/?report=20261122-195321-6can",
+      "publishedBy": "woahs-pub",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 25,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 59
+      }
+    },
+    {
       "id": "20261117-200650-h94f",
       "title": "Lightspeed Jack",
       "commanders": [
