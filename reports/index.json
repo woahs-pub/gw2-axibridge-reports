@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261130-201230-3jtt",
+      "title": "Nallusion, The Developër",
+      "commanders": [
+        "Nallusion",
+        "The Developër"
+      ],
+      "guild": {
+        "id": "23B352FB-9C18-EF11-81A9-8FB5CFBE7766",
+        "name": "Defîance",
+        "tag": "DEFI"
+      },
+      "dateStart": "2026-12-01T01:12:30.000Z",
+      "dateEnd": "2026-12-01T01:54:47.710Z",
+      "dateLabel": "11/30/2026, 8:12:30 PM - 11/30/2026, 8:54:47 PM",
+      "url": "https://woahs-pub.github.io/gw2-axibridge-reports/?report=20261130-201230-3jtt",
+      "publishedBy": "woahs-pub",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 19,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 34,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261122-195321-6can",
       "title": "Lightspeed Jack",
       "commanders": [
