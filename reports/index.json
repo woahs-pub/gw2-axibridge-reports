@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261211-212851-0os4",
+      "title": "Tilted Illusion",
+      "commanders": [
+        "Tilted Illusion"
+      ],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-12T02:28:51.000Z",
+      "dateEnd": "2026-12-12T03:21:41.050Z",
+      "dateLabel": "12/11/2026, 9:28:51 PM - 12/11/2026, 10:21:41 PM",
+      "url": "https://woahs-pub.github.io/gw2-axibridge-reports/?report=20261211-212851-0os4",
+      "publishedBy": "woahs-pub",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 18,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 48,
+        "avgEnemySize": 40
+      }
+    },
     {
       "id": "20261130-201230-3jtt",
       "title": "Nallusion, The Developër",
